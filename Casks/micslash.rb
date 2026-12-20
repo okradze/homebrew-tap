@@ -11,9 +11,14 @@ cask "micslash" do
 
   app "MicSlash.app"
 
+  # Unnotarized builds need their quarantine flag cleared, or Gatekeeper refuses them.
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/MicSlash.app"]
+  end
+
   uninstall quit: "com.okradze.micslash"
 
   zap trash: "~/Library/Preferences/com.okradze.micslash.plist"
 
-  caveats "If macOS blocks MicSlash, click Open Anyway in System Settings > Privacy & Security."
+  caveats "MicSlash isn't notarized. This cask clears its quarantine flag so macOS opens it."
 end
