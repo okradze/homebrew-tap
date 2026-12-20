@@ -15,5 +15,5 @@ cask "micslash" do
 
   zap trash: "~/Library/Preferences/com.okradze.micslash.plist"
 
-  caveats "MicSlash isn't notarized yet. If macOS blocks it, open System Settings > Privacy & Security and click Open Anyway."
+  caveats "If macOS blocks MicSlash, click Open Anyway in System Settings > Privacy & Security."
 end
