@@ -1,6 +1,6 @@
 cask "micslash" do
-  version "0.1.3"
-  sha256 "2b2ab82dcf250b0ec3b28ce880fb591d825155b058a222c1cbbbad71e2c129ab"
+  version "0.1.4"
+  sha256 "e17b390774d829fdc7eca4890cbf299903761eaf15565dc1d70c6ae7f803810e"
 
   url "https://github.com/okradze/micslash/releases/download/v#{version}/MicSlash.dmg"
   name "MicSlash"
